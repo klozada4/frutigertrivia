@@ -45,10 +45,10 @@ const quizData = [
     {
         question: "What is the term for a software application that enables users to access and view web pages on the Internet?",
         options: [
-            "Web browser",
+            "Web server",
             "Search engine",
             "Operating system",
-            "Web server"
+            "Web browser"
         ],
         answer: "Web browser"
     },
@@ -75,10 +75,10 @@ const quizData = [
     {
         question: "What does CSS control in web development?",
         options: [
-            "The appearance and styling of a webpage",
+            "Network connections",
             "The computer's operating system",
             "Database security",
-            "Network connections"
+            "The appearance and styling of a webpage"
         ],
         answer: "The appearance and styling of a webpage"
     },
@@ -116,9 +116,9 @@ const quizData = [
         question: "Which component is responsible for temporarily storing data while a computer is running?",
         options: [
             "SSD",
-            "RAM",
+            "Motherboard",
             "GPU",
-            "Motherboard"
+            "RAM"
         ],
         answer: "RAM"
     },
@@ -176,9 +176,9 @@ const quizData = [
         question: "What does multi-factor authentication (MFA) require?",
         options: [
             "Using the same password on multiple websites",
-            "Providing two or more different types of verification",
+            "Installing multiple antivirus programs",
             "Changing your username every month",
-            "Installing multiple antivirus programs"
+            "Providing two or more different types of verification"
         ],
         answer: "Providing two or more different types of verification"
     },
@@ -186,9 +186,9 @@ const quizData = [
         question: "What does the popular document file format acronym 'PDF' stand for?",
         options: [
             "Personal Data File",
-            "Portable Document Format",
+            "Program Data Format",
             "Printed Document Folder",
-            "Program Data Format"
+            "Portable Document Format"
         ],
         answer: "Portable Document Format"
     },
