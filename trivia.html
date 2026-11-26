@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Trivia Game</title>
+    <link rel="stylesheet" href="trivia.css">
+    <script src="trivia.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>IT Trivia Game</h1>
+        <p>Test your tech knowledge!!!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="trivia.html">Trivia Game</a>
+        <a href="mailto:klozada4@valenciacollege.edu">Email Me</a>
+    </nav>
+
+    <main class="quiz-container">
+
+        <!-- Welcome Screen -->
+        <section id="welcome-screen">
+            <h2>Welcome to the IT Trivia Game!</h2>
+            <p>Think you know your tech? Let's find out!!!</p>
+            <p>Answer the questions and see how high you can score.</p>
+            <button id="start-btn">Start Game</button>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen" class="hidden">
+            <div class="quiz-top">
+                <p id="question-count">Question 1 of 5</p>
+                <p id="score">Score: 0</p>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question">Question goes here</h2>
+
+            <div id="options" class="options-container"></div>
+
+            <p id="feedback"></p>
+
+            <button id="next-btn" disabled>Next Question</button>
+        </section>
+
+        <!-- Results Screen -->
+        <section id="results-screen" class="hidden">
+            <h2>All done! Great Job!!!</h2>
+            <p id="final-score"></p>
+            <p id="result-message"></p>
+            <button id="restart-btn">Play Again</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Thanks so much for playing!</p>
+    </footer>
+
+</body>
+</html>
