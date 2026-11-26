@@ -328,22 +328,13 @@ function showResults() {
     quizScreen.classList.add("hidden");
     resultsScreen.classList.remove("hidden");
 
-    progressElement.style.width = "100%";
+    finalScore.textContent = `${score} / ${quizData.length}`;
 
-    document.getElementById("final-score").textContent =
-        `${score} out of ${quizData.length}`;
-
-    let message;
-
-    if (score === quizData.length) {
-        message = "Perfect score! You're a tech genius!";
-    } else if (score >= 3) {
-        message = "Nice work! You know your technology!";
+    if (score < 10) {
+        resultMessage.textContent = "Try again! You can do it!";
     } else {
-        message = "Keep practicing! You'll get there!";
+        resultMessage.textContent = "Great job! You know your stuff!";
     }
-
-    document.getElementById("result-message").textContent = message;
 }
 
 // PLAY AGAIN
